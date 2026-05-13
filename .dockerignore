@@ -1,0 +1,14 @@
+node_modules
+dist
+build
+softdoc_render
+.tsbuildinfo
+.pyc
+__pycache__
+.git
+.idea
+.vscode
+coverage
+*.log
+Prompt.md
+rz_rule.md

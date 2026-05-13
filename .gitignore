@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+softdoc_render
+.tsbuildinfo
+.pyc
+__pycache__
+.DS_Store
+.idea
+.vscode
+*.log
+.env
+.env.*
+.turbo
+coverage
